@@ -49,6 +49,5 @@ HTML, CSS, JavaScript (Web Audio API) e Java (WebView no Android). Design no Fig
 ## Créditos
 STOP-Bang: questionário desenvolvido por Frances Chung e colaboradores (University Health Network). Protegido por direitos autorais; o uso em um produto real exige autorização.
 
-**[Seu nome]** — [seu papel: ideia, design no Figma etc.]
-
+**[Maxwell Wilhames Araujo Lobato]**
 Desenvolvido com auxílio de IA (Claude).
